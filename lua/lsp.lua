@@ -114,6 +114,13 @@ vim.lsp.config("helm_ls", {
 	},
 })
 
+vim.lsp.config("jdtls", {
+	on_attach = on_attach,
+	capabilities = capabilities,
+})
+
+vim.lsp.enable("jdtls")
+
 vim.lsp.config("emmet_language_server", {
 	on_attach = on_attach,
 	capabilities = capabilities,

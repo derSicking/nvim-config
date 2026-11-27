@@ -32,5 +32,6 @@ return {
 
 	automatic_enable_exclude = {
 		"rust_analyzer",
+		"jdtls",
 	},
 }
